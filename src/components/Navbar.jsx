@@ -8,6 +8,9 @@ export const Navbar = () => {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const location = useLocation();
+  // On Home the festive banner sits under the navbar, so keep the
+  // glass bar visible at the top instead of the transparent style.
+  const showBar = isScrolled || location.pathname === "/";
 
   useEffect(() => {
     const handleScroll = () => setIsScrolled(window.scrollY > 20);
@@ -34,7 +37,7 @@ export const Navbar = () => {
   to="/"
   className={cn(
     "flex items-center group rounded-full h-[32px] md:h-[52px] px-1 md:px-5 transition-all duration-500",
-    isScrolled
+    showBar
       ? "liquid-glass border border-white/10"
       : "bg-transparent"
   )}
@@ -45,7 +48,7 @@ export const Navbar = () => {
         <div
           className={cn(
             "hidden md:flex items-center gap-1 p-1 rounded-full transition-all duration-500",
-            isScrolled ? "liquid-glass" : "bg-transparent",
+            showBar ? "liquid-glass" : "bg-transparent",
           )}
         >
           <div className="flex items-center px-4 gap-1">

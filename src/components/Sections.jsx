@@ -543,7 +543,7 @@ export const Stats = () => {
             BY THE NUMBERS
           </span>
           <h2 className="heading-italic text-3xl sm:text-4xl md:text-5xl lg:text-6xl mb-3 md:mb-4">
-            Six years.
+            Seven years.
             <br />
             Still in the trenches.
           </h2>
@@ -555,7 +555,7 @@ export const Stats = () => {
 
         <div className="liquid-glass-strong p-5 sm:p-6 md:p-12 rounded-[32px] md:rounded-[40px] grid grid-cols-2 md:grid-cols-4 gap-5 md:gap-8 text-center mt-8 md:mt-12">
           {[
-            { val: "6+", label: "Years in IT GTM" },
+            { val: "7+", label: "Years in IT GTM" },
             { val: "500+", label: "IT Companies Served" },
             { val: "3x", label: "Avg Pipeline Growth" },
             { val: "$57M+", label: "Revenue Influenced" },

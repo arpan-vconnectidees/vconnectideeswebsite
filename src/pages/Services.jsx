@@ -225,7 +225,7 @@ export const Services = () => {
               {
                 icon: <Code2 className="w-6 h-6" />,
                 title: "IT Sector Expertise",
-                desc: "With 6+ years of specialized experience, we speak the language of IT services, SaaS, and complex technical solutions."
+                desc: "With 7+ years of specialized experience, we speak the language of IT services, SaaS, and complex technical solutions."
               },
               {
                 icon: <Target className="w-6 h-6" />,
